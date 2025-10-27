@@ -1,0 +1,106 @@
+body{
+}
+.nutrients{
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+
+.introduction{
+    background-color: aquamarine;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 10px;
+}
+.wellness{
+    background-color: aquamarine;
+    text-align: center;
+    margin-top:5px;
+}
+.contact{
+    background-color: coral;
+    input{
+        padding: 5px;
+        margin-bottom:10px ;
+        width: 100%;
+        justify-items: center;
+    }
+    
+}
+.button{
+    background-color: blue;
+    padding: 10px;
+    color: aliceblue;
+    margin-top: 10px;
+    border-radius: 10px;
+    border-color: none;
+    cursor: pointer;
+}
+.form{
+    padding: 10px;
+
+    }
+    .about{
+        font-family: Arial, Helvetica, sans-serif;
+        margin: 0;
+        line-height: 1.5;
+        background-color:cadetblue;
+    }
+    .about{
+        background-color: cornflowerblue;
+        
+    }
+    .nav{
+        color: white;
+        margin-right: 12px;
+        font-weight: bold;
+    }
+    .logo{
+        width: 120px;
+        height: auto;
+        display: block;
+        margin: 10px;
+        margin-bottom: 5px;
+        border: 0;
+    }
+    .banner{
+        width: 500px;
+        height: auto;
+        display: flex;
+        margin: 10px auto;
+        margin-top: 2px;
+    }
+    .container{
+        background-color: cadetblue;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    }
+    .navigate{
+        text-align: center;
+        background-color: aquamarine;
+        line-height: 50px;
+        color: black;
+        border-radius: 120px;
+         }
+    .form{
+        width: 50%;
+        justify-content: center;
+        text-align: center;
+    }
+    .nutrition{
+        background-color: antiquewhite;
+    }
+    .benefits{
+        background-color: antiquewhite;
+        
+    }
+    .fats{
+       margin-top: 50px; 
+       
+    }
+
+    
+    
+    
+
+    
+ 
+    
